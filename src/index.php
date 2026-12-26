@@ -5,5 +5,6 @@ function saluer($nom) {
 }
 
 echo saluer("Anas");
+echo "<br>Test SonarCloud";
 
 ?>
